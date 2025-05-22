@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>TodoView</title>
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
+    <%= javascript_include_tag "application", "data-turbo-track": "reload" %>
+  </head>
+
+  <body>
+    <header>
+      <p><%= greeting_message %></p>
+      <p><%= visit_info %></p>
+      <p><%= page_visits_info %></p>
+    </header>
+
+    <%= yield %>
+  </body>
+</html>
